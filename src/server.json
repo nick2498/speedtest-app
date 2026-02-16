@@ -1,0 +1,5 @@
+[
+  { "name": "Mumbai", "base": "https://mumbai.yourcdn.com" },
+  { "name": "Delhi", "base": "https://delhi.yourcdn.com" },
+  { "name": "Singapore", "base": "https://sg.yourcdn.com" }
+]

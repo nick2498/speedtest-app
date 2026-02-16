@@ -1,13 +1,30 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>speedtest-app</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Internet Speed Test - Check Your WiFi Speed Online</title>
+  <meta name="description" content="Free internet speed test. Check download, upload and ping instantly.">
+  <link rel="canonical" href="https://yourdomain.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00c6ff">
+  <meta name="robots" content="index,follow">
+  <link rel="manifest" href="/manifest.webmanifest">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Internet Speed Test",
+      "url": "https://yourdomain.com",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any"
+    }
+  </script>
+</body>
+
 </html>
